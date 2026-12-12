@@ -1,0 +1,13 @@
+# Mensch und Land
+
+- PDF-Preview lädt die echte PDF (das ist lahm und verschwendet Datenvolumen) -> Thumbnails generieren
+- "PDF VERFÜGBAR" und "DOKUMENTATION" ist nicht ganz klar was das bedeutet
+- Die schöne Briefmarke ist verloren. Muss Olaf entscheiden
+- Es fehlt ein Indikator, dass man scrollen kann/soll
+- Die Titelknöpfe sind redundant/unklar (man kann die punkte verbinden: ein pfeil mit dem titel alle ausgaben)
+- Es könnten ein paar icons gut tun (dokument/pdf icon für aktuelle ausgabe öffnen)
+- Es sind zu viele Zahlen: im header, pdf hat mb zwei mal, unten nochmal die selben zahlen
+- Themen und Seiten ist Gitter layout nicht gut wenn es so ungläßig viele punkte gibt
+- Themen und Seiten ist eine Art Wiki. Hier wäre schon wenn man ein paar Bilder und Kategorien aufbereitet, damit man auch klicken will.
+- Allerlei ist ein Link zu Beiträge?
+- Bilder fehlen bei den Beiträgen

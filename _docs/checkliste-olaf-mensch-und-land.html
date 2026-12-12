@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkliste: Website-Relaunch mensch-und-land.de – Treffen mit Olaf Spillner</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+    :root {
+      --primary: #821a00;
+      --primary-dark: #5a1200;
+      --primary-light: #cf2900;
+      --primary-bg: #fcf1ee;
+      --secondary: #6d5d10;
+      --secondary-bg: #f7f5e8;
+      --bg: #f5f2eb;
+      --surface: #ffffff;
+      --text: #2c1b18;
+      --text-muted: #665d58;
+      --border: #dfd7c9;
+      --font-serif: "Georgia", "Cambria", "Times New Roman", serif;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); color: var(--text); background: #e2ddd5; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .screen-toolbar { position: sticky; top: 0; z-index: 100; background: #2c1b18; color: #fff; padding: 10px 20px; display: flex; justify-content: center; align-items: center; gap: 16px; font-size: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.25); }
+    .screen-toolbar button { background: var(--primary); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 7px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 13px; }
+    .screen-toolbar button:hover { background: var(--primary-dark); }
+    .pages-wrapper { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px 12px 60px; }
+    .page { width: 210mm; min-height: 297mm; height: 297mm; background: #fff; padding: 16mm 18mm 14mm 18mm; box-shadow: 0 4px 15px rgba(0,0,0,0.15); position: relative; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+    .header-bar { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--primary); padding-bottom: 12px; margin-bottom: 14px; }
+    .header-title-block h1 { font-family: var(--font-serif); font-size: 19pt; color: var(--primary); line-height: 1.15; margin-bottom: 3px; }
+    .header-title-block p { font-size: 9.5pt; color: var(--text-muted); }
+    .header-badge { background: var(--primary-bg); color: var(--primary); border: 1px solid #eccbc2; font-size: 8pt; font-weight: 700; text-transform: uppercase; padding: 5px 10px; border-radius: 4px; white-space: nowrap; text-align: right; }
+    .section-title { font-family: var(--font-serif); font-size: 11.5pt; font-weight: 700; color: var(--primary); background: var(--primary-bg); border-left: 3.5px solid var(--primary); padding: 3px 8px; margin: 10px 0 7px; display: flex; justify-content: space-between; align-items: center; }
+    .section-title span.tag { font-family: var(--font-sans); font-size: 7.5pt; font-weight: 600; text-transform: uppercase; color: var(--primary); background: #fff; padding: 1px 6px; border-radius: 3px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+    .card { background: #faf8f5; border: 1px solid var(--border); border-radius: 5px; padding: 8px 10px; font-size: 8.5pt; line-height: 1.35; }
+    .card h4 { font-size: 9pt; color: var(--primary); margin-bottom: 3px; display: flex; align-items: center; gap: 5px; }
+    .check-list { list-style: none; margin-bottom: 8px; }
+    .check-item { display: flex; align-items: flex-start; gap: 7px; font-size: 8.5pt; padding: 4px 0; border-bottom: 1px dashed #eee; line-height: 1.35; }
+    .check-item:last-child { border-bottom: none; }
+    .box-checkbox { width: 14px; height: 14px; border: 1.5px solid #555; border-radius: 3px; margin-top: 2px; flex-shrink: 0; background: #fff; }
+    .box-checked { width: 14px; height: 14px; border: 1.5px solid var(--primary); border-radius: 3px; margin-top: 2px; flex-shrink: 0; background: var(--primary-bg); color: var(--primary); font-size: 10px; line-height: 12px; text-align: center; font-weight: bold; }
+    .check-text strong { color: #111; }
+    .check-text span.hint { color: var(--text-muted); font-size: 7.8pt; display: block; margin-top: 1px; }
+    .notes-box { border: 1px dashed #b5ae9f; border-radius: 5px; background: #fdfcf9; padding: 8px 10px; margin-top: 6px; }
+    .note-line { height: 20px; border-bottom: 1px dotted #ccc; margin-bottom: 2px; }
+    .page-footer { border-top: 1px solid var(--border); padding-top: 6px; font-size: 7.5pt; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center; }
+    @media print {
+      body { background: none; }
+      .screen-toolbar { display: none !important; }
+      .pages-wrapper { padding: 0; gap: 0; display: block; }
+      .page { box-shadow: none; margin: 0; padding: 14mm 16mm 12mm 16mm; page-break-after: always; break-after: page; }
+      .page:last-child { page-break-after: auto; break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="screen-toolbar">
+    <span>📋 <strong>Gesprächsleitfaden &amp; Checkliste:</strong> Magazin-Archiv mensch-und-land.de</span>
+    <button onclick="window.print()">🖨️ Checkliste drucken / PDF speichern</button>
+  </aside>
+
+  <main class="pages-wrapper">
+    <!-- SEITE 1 -->
+    <article class="page">
+      <div>
+        <header class="header-bar">
+          <div class="header-title-block">
+            <h1>Mensch und Land (mensch-und-land.de)</h1>
+            <p>Gesprächsleitfaden &amp; Vorführ-Checkliste: Magazin &amp; Schriftenreihe <strong>Tollensetaler Stimme</strong></p>
+          </div>
+          <div class="header-badge">
+            Datum: 30.11.2026<br>
+            Regionalmagazin
+          </div>
+        </header>
+
+        <section>
+          <div class="section-title">
+            <span>1. Status Quo – Was auf der Webseite bereits fertig ist</span>
+            <span class="tag">Gesichert &amp; Lauffähig</span>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <h4>📖 76 Ausgaben der Tollensetaler Stimme</h4>
+              Vollständiges Magazin-Archiv von August 2009 bis August 2026 als PDFs samt hochaufgelösten Titel-Covern direkt zum Durchblättern und Herunterladen.
+            </div>
+            <div class="card">
+              <h4>🏛️ 56 Themenseiten unter Original-URLs</h4>
+              Alle gewachsenen Inhaltsrubriken: Schlossanlage Broock, Ferkelfabrik Alt Tellin, Mahnwache, Arme Schweine, Burg Klempenow, Kulturgut Freiland u.v.m.
+            </div>
+            <div class="card">
+              <h4>💬 Statisches Forum-Archiv (ade/)</h4>
+              Die gesamte historische phpBB-Community (2013–2018) mit allen Diskussionen, Fachbeiträgen und Dateianhängen statisch und suchmaschinenfest konserviert.
+            </div>
+            <div class="card">
+              <h4>📅 163 Termine &amp; 21 Blogbeiträge</h4>
+              Vollständige Chronologie der regionalen Veranstaltungen, Poetenfrühstücke, Transit-Festivals und Fachbeiträge im sauberen Archiv.
+            </div>
+            <div class="card">
+              <h4>⚡ WordPress-Befreiung &amp; Zero-Build</h4>
+              Keine fehleranfällige PHP-Datenbank mehr, keine Hacker-Gefahr, keine Update-Pflicht. Reines, unzerstörbares HTML5/CSS/JS.
+            </div>
+            <div class="card">
+              <h4>🔒 100% DSGVO-konform &amp; Sicher</h4>
+              Keinerlei Drittanbieter-Tracker, werbefrei, keine Cookie-Banner-Pflicht – blitzschnelle Ladezeiten auch im ländlichen Mobilfunknetz.
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <span>2. Vorführung am Bildschirm – Was Tilmann Olaf zeigt</span>
+            <span class="tag">Präsentation</span>
+          </div>
+          <ul class="check-list">
+            <li class="check-item">
+              <div class="box-checked">✓</div>
+              <div class="check-text">
+                <strong>Magazin-Katalog (Startseite):</strong>
+                <span class="hint">Demonstration der 76 Ausgaben-Cover und des direkten PDF-Aufrufs im Browser.</span>
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checked">✓</div>
+              <div class="check-text">
+                <strong>Themenübersicht (<code>themen/index.html</code>):</strong>
+                <span class="hint">Die Fülle der regionalen Dokumentationen (Broock, Klempenow, Naturraum, Umwelt) vorführen.</span>
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checked">✓</div>
+              <div class="check-text">
+                <strong>Forum-Konserve (<code>ade/index.html</code>):</strong>
+                <span class="hint">Zeigen, dass keine alten Beiträge oder Anhänge der Gemeinschaft verloren gegangen sind.</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <footer class="page-footer">
+        <span>Mensch und Land · Tollensetaler Stimme · mensch-und-land.de</span>
+        <span>Seite 1 von 2</span>
+      </footer>
+    </article>
+
+    <!-- SEITE 2 -->
+    <article class="page">
+      <div>
+        <header class="header-bar">
+          <div class="header-title-block">
+            <h1>Abstimmung &amp; Beschlüsse mit Olaf</h1>
+            <p>Fragen zur Redaktion, Magazin-Fortführung und Domain-Umschaltung</p>
+          </div>
+          <div class="header-badge">
+            Beschlussfassung<br>
+            mensch-und-land.de
+          </div>
+        </header>
+
+        <section>
+          <div class="section-title">
+            <span>3. Konkrete Entscheidungs-Checkliste</span>
+            <span class="tag">Heute besprechen</span>
+          </div>
+          <ul class="check-list">
+            <li class="check-item">
+              <div class="box-checkbox"></div>
+              <div class="check-text">
+                <strong>Vollständigkeit der Hefte (Tollensetaler Stimme):</strong>
+                Fehlen noch frühe Einzelausgaben aus den Anfangsjahren (2009–2011), die Olaf als gedrucktes Papierexemplar hat und einscannen möchte?
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checkbox"></div>
+              <div class="check-text">
+                <strong>Ausrichtung &amp; Zukunft:</strong>
+                Soll <em>mensch-und-land.de</em> als dauerhaftes, geschlossenes Wissensarchiv stehen – oder sind künftige neue Ausgaben / Artikel geplant?
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checkbox"></div>
+              <div class="check-text">
+                <strong>Startseiten-Fokus:</strong>
+                Sollen bestimmte Schwerpunkte (z. B. Großbrand-Sonderausgabe Alt Tellin oder Schloss Broock) ganz oben hervorgehoben werden?
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checkbox"></div>
+              <div class="check-text">
+                <strong>Impressum &amp; Kontaktdaten:</strong>
+                Herausgeber- und Redaktionsangaben prüfen: Olaf Spillner, Hohenbüssow 1. Mailadresse <code>info@mensch-und-land.de</code> beibehalten?
+              </div>
+            </li>
+            <li class="check-item">
+              <div class="box-checkbox"></div>
+              <div class="check-text">
+                <strong>Domain &amp; Server-Umschaltung:</strong>
+                Die Domain <em>mensch-und-land.de</em> war wegen PHP-Problemen gestört. Mit der statischen Version kann sie sofort per SFTP/GitHub Pages wieder online gehen! Zugangsdaten klären.
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <span>4. Notizen &amp; Beschlüsse aus dem Treffen</span>
+            <span class="tag">Protokoll</span>
+          </div>
+          <div class="notes-box">
+            <div style="font-size: 8pt; font-weight: 700; color: #555; margin-bottom: 4px;">Wichtigste Absprachen &amp; Beschlüsse:</div>
+            <div class="note-line"></div>
+            <div class="note-line"></div>
+            <div class="note-line"></div>
+            <div class="note-line"></div>
+            <div class="note-line"></div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px;">
+            <div class="notes-box">
+              <div style="font-size: 8pt; font-weight: 700; color: #555; margin-bottom: 3px;">Wer liefert was bis wann?</div>
+              <div class="note-line"></div>
+              <div class="note-line"></div>
+              <div class="note-line"></div>
+            </div>
+            <div class="notes-box">
+              <div style="font-size: 8pt; font-weight: 700; color: #555; margin-bottom: 3px;">Domain-Go-Live Termin:</div>
+              <div class="note-line"></div>
+              <div class="note-line"></div>
+              <div class="note-line"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="page-footer">
+        <span>Mensch und Land · Tollensetaler Stimme · mensch-und-land.de</span>
+        <span>Seite 2 von 2</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

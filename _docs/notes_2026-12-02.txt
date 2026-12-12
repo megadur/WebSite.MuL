@@ -1,0 +1,7 @@
+Ich habe gestern mit Olaf gesprochen und folgendes mitgenommen:
+- "Mensch und Land" - genau diese Schreibweise- ist die aktive Seite. Alle anderen werden als Archiv eingebettet
+- Der Menupunkt "Forum" wird "Forum-Archiv"
+- Der Menupunkt "Archiv" wird "Tollensetaler Stimme - Archiv"
+- Er möchte das alte Design "Güllefarben" behalten, aber unsere moderne Struktur ebenfalls
+- Wir sollen eine Lösung suchen um aus den verschachtelten Menupunkten zu kommen
+- es gibt ein Archiv "Freiraum Brook, das soll auch über diese Seite abrufbar sein, also auch eine Art Archiv.
