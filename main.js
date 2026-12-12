@@ -93,4 +93,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
         applyTopicFilter();
     }
+
+    // Track PDF clicks in GoatCounter (cookieless event)
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href$=".pdf"], a[href*=".pdf?"]');
+        if (!link || !window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+        const href = link.getAttribute('href') || '';
+        const filename = href.split('/').pop().split('?')[0];
+        if (!filename) return;
+        window.goatcounter.count({
+            path: 'pdf/' + filename,
+            title: 'PDF: ' + filename,
+            event: true
+        });
+    });
 });
