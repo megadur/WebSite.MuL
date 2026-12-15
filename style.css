@@ -272,7 +272,7 @@ a:hover {
 .hero-stamp-wrap {
     position: absolute;
     top: 5.25rem;
-    right: 2.25rem;
+    right: 3.75rem;
     z-index: 2;
     display: flex;
     justify-content: center;
@@ -371,6 +371,20 @@ a:hover {
 }
 
 @media (max-width: 860px) {
+    .hero-stamp-wrap {
+        top: 5rem;
+        right: 2.5rem;
+    }
+    .hero-stamp {
+        width: 115px;
+    }
+    .hero-content {
+        max-width: calc(100% - 160px);
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 640px) {
     .hero-original-grid {
         flex-direction: column;
         gap: 1.5rem;
