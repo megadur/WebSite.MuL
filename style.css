@@ -295,9 +295,9 @@ a:hover {
 .hero-content {
     position: relative;
     z-index: 1;
-    max-width: 540px;
+    max-width: 600px;
     text-align: left;
-    padding: 1.85rem 2.1rem;
+    padding: 1.75rem 2rem;
     color: var(--color-white);
     background: rgba(59, 50, 8, 0.56);
     backdrop-filter: blur(5px);
@@ -308,14 +308,15 @@ a:hover {
 }
 
 .hero-content h1 {
-    font-size: clamp(2.4rem, 4.6vw, 3.8rem);
+    font-size: clamp(1.4rem, 3.5vw, 2.75rem);
+    white-space: nowrap;
     color: var(--color-white);
     margin-bottom: 0.9rem;
     text-shadow: 0 3px 10px rgba(0,0,0,0.35);
 }
 
 .hero-content p {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
     margin-bottom: 1.5rem;
     font-weight: 400;
     line-height: 1.6;
@@ -623,7 +624,7 @@ footer {
         padding: 0 1.25rem;
     }
     .hero-content h1 {
-        font-size: 2.6rem;
+        font-size: clamp(1.35rem, 5.2vw, 2.2rem);
     }
     .about-grid {
         grid-template-columns: 1fr;
