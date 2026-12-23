@@ -1289,6 +1289,101 @@ footer {
     white-space: nowrap;
 }
 
+.archive-search-bar {
+    max-width: 860px;
+    margin: 0 auto 1.5rem;
+}
+
+.archive-search-clear {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-dark);
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.archive-search-clear:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.archive-search-empty {
+    text-align: center;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 2rem 1.5rem;
+    margin: 1.5rem auto 0;
+    max-width: 680px;
+    color: var(--color-dark);
+    font-size: 1rem;
+}
+
+.archive-search-reset-link {
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+.issue-match-snippets {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-left: 3px solid var(--color-secondary);
+    border-radius: 6px;
+    padding: 0.55rem 0.7rem;
+    margin-bottom: 0.9rem;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--color-dark);
+}
+
+.issue-match-link {
+    display: block;
+    color: var(--color-dark);
+    padding: 0.22rem 0;
+    border-bottom: 1px dashed rgba(109, 93, 16, 0.2);
+}
+
+.issue-match-link:last-of-type {
+    border-bottom: none;
+}
+
+.issue-match-link:hover {
+    color: var(--color-primary);
+}
+
+.issue-match-page {
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-right: 0.25rem;
+}
+
+.issue-match-snippets mark {
+    background: var(--color-accent-light);
+    color: var(--color-darker);
+    padding: 0 2px;
+    border-radius: 2px;
+    font-weight: 600;
+}
+
+.issue-match-more {
+    margin-top: 0.3rem;
+    font-size: 0.76rem;
+    color: #666;
+    font-weight: 600;
+}
+
 .flat-topics-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
